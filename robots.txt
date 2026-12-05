@@ -1,4 +1,3 @@
 User-agent: *
 Allow: /
-
-Sitemap: https://primecommerce.pages.dev/sitemap.xml
+Sitemap: https://YOUR-DOMAIN/sitemap.xml
