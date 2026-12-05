@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 480" role="img" aria-label="Illustration of an ecommerce growth dashboard">
+<defs>
+<linearGradient id="gd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#E6C877"/><stop offset="1" stop-color="#C9A24B"/></linearGradient>
+<linearGradient id="nv" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#16346b"/><stop offset="1" stop-color="#0c2250"/></linearGradient>
+<linearGradient id="ar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#C9A24B" stop-opacity=".45"/><stop offset="1" stop-color="#C9A24B" stop-opacity="0"/></linearGradient>
+</defs>
+<circle cx="440" cy="90" r="120" fill="#C9A24B" opacity=".08"/>
+<circle cx="90" cy="400" r="90" fill="#fff" opacity=".05"/>
+<rect x="40" y="50" width="420" height="300" rx="22" fill="url(#nv)" stroke="#C9A24B" stroke-opacity=".5"/>
+<rect x="40" y="50" width="420" height="44" rx="22" fill="#0A1F44"/>
+<circle cx="68" cy="72" r="6" fill="#C9A24B"/><circle cx="90" cy="72" r="6" fill="#fff" opacity=".5"/><circle cx="112" cy="72" r="6" fill="#fff" opacity=".25"/>
+<g fill="#fff" opacity=".12"><rect x="64" y="116" width="110" height="64" rx="10"/><rect x="190" y="116" width="110" height="64" rx="10"/><rect x="316" y="116" width="120" height="64" rx="10"/></g>
+<g fill="#E6C877"><rect x="76" y="128" width="46" height="8" rx="4"/><rect x="202" y="128" width="58" height="8" rx="4"/><rect x="328" y="128" width="40" height="8" rx="4"/></g>
+<g fill="#fff" opacity=".8"><rect x="76" y="148" width="80" height="14" rx="4"/><rect x="202" y="148" width="70" height="14" rx="4"/><rect x="328" y="148" width="90" height="14" rx="4"/></g>
+<path d="M64 310 C110 290 130 270 170 276 S240 240 290 232 S370 210 436 170 V320 H64Z" fill="url(#ar)"/>
+<path d="M64 310 C110 290 130 270 170 276 S240 240 290 232 S370 210 436 170" fill="none" stroke="url(#gd)" stroke-width="4" stroke-linecap="round"/>
+<g fill="#fff"><circle cx="170" cy="276" r="5"/><circle cx="290" cy="232" r="5"/><circle cx="436" cy="170" r="6" fill="#E6C877"/></g>
+<g transform="translate(330 250)"><rect width="190" height="170" rx="20" fill="#fff" stroke="#E3E8F1"/>
+<rect x="18" y="18" width="154" height="62" rx="12" fill="#0A1F44"/>
+<path d="M50 62l18-24 16 14 20-26 22 22" fill="none" stroke="#E6C877" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="18" y="96" width="90" height="10" rx="5" fill="#0A1F44" opacity=".85"/><rect x="18" y="116" width="130" height="8" rx="4" fill="#0A1F44" opacity=".2"/>
+<rect x="18" y="134" width="64" height="22" rx="11" fill="url(#gd)"/></g>
+<g transform="translate(36 340)"><rect width="150" height="96" rx="18" fill="#fff" stroke="#E3E8F1"/>
+<path d="M30 30h12l8 28h38l8-22H46" fill="none" stroke="#0A1F44" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="58" cy="72" r="5" fill="#C9A24B"/><circle cx="88" cy="72" r="5" fill="#C9A24B"/></g>
+</svg>
